@@ -1,0 +1,85 @@
+1.Create a react app 
+    open terminal 
+        --> npm create vite@latest
+        -->react-task
+        -->react
+        -->JavaScript
+        --> Yes
+        --> Yes
+        --> O enter
+react-task app is created
+
+
+2. Create a database folder in the same folder outside react-task app.
+        create a users file using .json extension in database folder.
+
+3. Change icon in the titile bar using link tag in index.html
+        <link rel="icon" type="image/x-icon" href="" type="image/x-icon">
+
+4. Install axios, react-router-dom, react-dom
+
+5. in main.jsx add Broeser router.
+    <BrowserRouter>
+        <App></App>
+    </BrowserRouter>
+
+6. In App.jsx remove complete code under return keyword and check for any errors
+
+7. In src folder create  a new folder named Components
+    In Components folder create 3 react Components
+        Home.jsx
+        Create.jsx
+        Edit.jsx 
+    and create function based Components in each component usinf rafce
+
+8. In json file create at least 2 users and run the json server 
+        npm install -g json-server
+        cd data 
+        json-server --watch users.json 
+        copy end points : http://localhost:3000/users
+        to change port: --port xxxx
+        xxxx ---> desires 4 digit number
+    test if the end points are working or not 
+
+9. Create another folder in scr for all css files and import them into components
+
+<div id='body'>
+          <div id='card'>
+            <div id='image'>
+                <img src="" alt="userImage" />
+            </div>
+            <div id='details'>
+              <h2>UserName</h2>
+              <p>Name: </p>
+              <p>Email: </p>
+              <p>PhoneNo:</p>
+              <p>website: </p>
+            </div>
+            <div id='foot'>
+              <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-heart" viewBox="0 0 16 16">
+  <path d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15"/>
+</svg></span>
+              <span>|</span>
+              <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-pencil-square" viewBox="0 0 16 16">
+  <path d="M15.502 1.94a.5.5 0 0 1 0 .706L14.459 3.69l-2-2L13.502.646a.5.5 0 0 1 .707 0l1.293 1.293zm-1.75 2.456-2-2L4.939 9.21a.5.5 0 0 0-.121.196l-.805 2.414a.25.25 0 0 0 .316.316l2.414-.805a.5.5 0 0 0 .196-.12l6.813-6.814z"/>
+  <path fill-rule="evenodd" d="M1 13.5A1.5 1.5 0 0 0 2.5 15h11a1.5 1.5 0 0 0 1.5-1.5v-6a.5.5 0 0 0-1 0v6a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5v-11a.5.5 0 0 1 .5-.5H9a.5.5 0 0 0 0-1H2.5A1.5 1.5 0 0 0 1 2.5z"/>
+</svg></span>
+              <span>|</span>
+              <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-trash3" viewBox="0 0 16 16">
+  <path d="M6.5 1h3a.5.5 0 0 1 .5.5v1H6v-1a.5.5 0 0 1 .5-.5M11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3A1.5 1.5 0 0 0 5 1.5v1H1.5a.5.5 0 0 0 0 1h.538l.853 10.66A2 2 0 0 0 4.885 16h6.23a2 2 0 0 0 1.994-1.84l.853-10.66h.538a.5.5 0 0 0 0-1zm1.958 1-.846 10.58a1 1 0 0 1-.997.92h-6.23a1 1 0 0 1-.997-.92L3.042 3.5zm-7.487 1a.5.5 0 0 1 .528.47l.5 8.5a.5.5 0 0 1-.998.06L5 5.03a.5.5 0 0 1 .47-.53Zm5.058 0a.5.5 0 0 1 .47.53l-.5 8.5a.5.5 0 1 1-.998-.06l.5-8.5a.5.5 0 0 1 .528-.47M8 4.5a.5.5 0 0 1 .5.5v8.5a.5.5 0 0 1-1 0V5a.5.5 0 0 1 .5-.5"/>
+</svg></span>
+            </div>
+          </div>
+        </div>
+
+
+API for images:
+https://api.dicebear.com/9.x/adventurer/svg?seed=${value.username}
+
+
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
+git push -u origin main

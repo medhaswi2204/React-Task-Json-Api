@@ -1,0 +1,50 @@
+#create{
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    /* border: 2px solid purple; */
+    background-color: rgb(233, 204, 233);
+}
+
+#createcard{
+    height: 370px;
+    width: 450px;
+    border: 2px solid purple;
+    margin: 90px  auto;
+}
+
+.head{
+    height: 40px;
+    /* width: inherit; */
+    background-color: purple;
+    color: white;
+    text-align: center;
+    padding-top: 5px;
+}
+
+.footer{
+    /* width: inherit; */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    cursor: pointer;
+}
+.form{
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 30px;
+}
+
+.form input{
+    height: 30px;
+    width: 300px;
+    font-size: 16px;
+    background-color: rgb(240, 220, 240);
+    padding-left: 5px;
+    border-radius: 2px;
+}
+
+.form td{
+    height: 30px;
+    font-size: 16px;
+}

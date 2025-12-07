@@ -1,0 +1,86 @@
+
+/* 
+#home{
+    border: 2px solid red;
+} */
+
+#body{
+    padding-top: 20px;
+}
+
+h1{
+    text-align: center;
+    width: 100%;
+    /* border-bottom: 2px solid; */
+    height: 60px;
+    padding-top: 10px;
+    background-color: rgb(167, 15, 167);
+    /* box-shadow: 0px 5px 18px purple; */
+    /* border: none;
+    text-decoration: none;
+    color: aliceblue; */
+}
+
+link1 {
+    color: aliceblue;
+    text-decoration: none;
+}
+
+#body{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    background-color: plum;
+}
+
+#card{
+    height: 350px;
+    width: 18%;
+    border: 2px solid purple;
+    margin: 10px 10px;
+    line-height: 24px;
+    border-radius: 20px;
+}
+
+#card:hover{
+    box-shadow: 10px 10px 15px purple;
+}
+
+#image{
+    height: 130px;
+    width: 100%;
+    border-bottom: 1px solid black;
+}
+#image img{
+    height: inherit;
+    width: inherit;
+}
+
+#foot{
+    /* list-style: none; */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    /* border-top: 2px solid black;
+    border-bottom: 2px solid black; */
+    /* height: 60px; */
+}
+
+#foot span{
+    margin-top: 4px;
+    /* margin-bottom: 8px; */
+    cursor: pointer;
+}
+
+#details{
+    text-align: center;
+    margin-top: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid black;
+}
+
+/* #details h2{
+    margin-top: 10px;
+} */
+

@@ -1,0 +1,94 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "medha@1",
+      "name": "Medha",
+      "email": "medha@gmail.com",
+      "phone": 1234567890,
+      "website": "www.medha.com",
+      "address": "Hyderabad, Telangana",
+      "company": "ExcelR"
+    },
+    {
+      "id": "2",
+      "username": "medha@2",
+      "name": "Medha",
+      "email": "medha@gmail.com",
+      "phone": 1234567890,
+      "website": "www.medha.com",
+      "address": "Hyderabad, Telangana",
+      "company": "ExcelR"
+    },
+    {
+      "id": "3",
+      "username": "medha@3",
+      "name": "Medha",
+      "email": "medha@gmail.com",
+      "phone": 1234567890,
+      "website": "www.medha.com",
+      "address": "Hyderabad, Telangana",
+      "company": "ExcelR"
+    },
+    {
+      "id": "4",
+      "username": "medha@4",
+      "name": "Medha",
+      "email": "medha@gmail.com",
+      "phone": 1234567890,
+      "website": "www.medha.com",
+      "address": "Hyderabad, Telangana",
+      "company": "ExcelR"
+    },
+    {
+      "id": "5",
+      "username": "medha@5",
+      "name": "Medha",
+      "email": "medha@gmail.com",
+      "phone": 1234567890,
+      "website": "www.medha.com",
+      "address": "Hyderabad, Telangana",
+      "company": "ExcelR"
+    },
+    {
+      "id": "1001",
+      "username": "guesswhat@1001",
+      "name": "GuessWhat",
+      "email": "guesswhat@gmail.com",
+      "phone": "9876513279",
+      "website": "www.guesswhat.com",
+      "address": "Nizamabad",
+      "company": "MallaReddy"
+    },
+    {
+      "id": "1002",
+      "username": "guesswhat@1002",
+      "name": "GuessWhat",
+      "email": "guesswhat@gmail.com",
+      "phone": "9876513279",
+      "website": "www.guesswhat.com",
+      "address": "Nizamabad",
+      "company": "MallaReddy"
+    },
+    {
+      "id": "1003",
+      "username": "guesswhat@1003",
+      "name": "GuessWhat",
+      "email": "guesswhat@gmail.com",
+      "phone": "9876513279",
+      "website": "www.guesswhat.com",
+      "address": "Nizamabad",
+      "company": "MallaReddy"
+    },
+    {
+      "id": "1004",
+      "username": "guesswhat@1004",
+      "name": "GuessWhat",
+      "email": "guesswhat@gmail.com",
+      "phone": "9876513279",
+      "website": "www.guesswhat.com",
+      "address": "Nizamabad",
+      "company": "MallaReddy"
+    }
+  ]
+}
